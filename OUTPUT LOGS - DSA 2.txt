@@ -1,0 +1,83 @@
+PROBLEM 1. Two numbers sum to k
+
+    ENTER NUMBER OF ELEMENTS IN ARR : 
+    4
+    ENTER ARRAY ELEMS : 
+
+    10
+    15
+    3
+    7
+    ENTER VALUE OF K : 
+    17
+    true
+
+    ENTER NUMBER OF ELEMENTS IN ARR : 
+    5
+    ENTER ARRAY ELEMS : 
+
+    35
+    21
+    4
+    12
+    9
+    ENTER VALUE OF K : 
+    38
+    false
+
+PROBLEM 2. Rearrange string so no two adjacent are the same
+
+    ENTER STRING : 
+    ababac
+
+    REARRANGED STRING : abacba
+
+    ENTER STRING : 
+    aaab
+
+    REARRANGED STRING : null
+
+PROBLEM 3. Fixed point in a sorted array
+
+    ENTER THE VALUE OF N : 
+    4
+    ENTER ARRAY ELEMENTS : 
+
+    -6
+    0
+    2
+    40
+    FIXED POINT = 2
+
+    ENTER THE VALUE OF N : 
+    4
+    ENTER ARRAY ELEMENTS : 
+
+    1
+    5
+    7
+    8
+    FIXED POINT = false
+
+PROBLEM 4. Sort an array using Java built-in method
+
+    ENTER VALUE OF N : 
+    4
+    ENTER ARRAY ELEMS : 
+    45
+    7
+    91
+    1
+    SORTED ARRAY : [1, 7, 45, 91]
+
+    ENTER VALUE OF N : 
+    7
+    ENTER ARRAY ELEMS : 
+    9
+    8
+    7
+    6
+    5
+    4
+    3
+    SORTED ARRAY : [3, 4, 5, 6, 7, 8, 9]

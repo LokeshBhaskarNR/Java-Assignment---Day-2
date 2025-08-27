@@ -1,0 +1,147 @@
+
+--- Product Management Menu ---
+1. Add Product
+2. Search Product
+3. Get All Products
+4. Update Product
+5. Delete Product
+6. Add to Cart
+7. Exit
+Enter your choice: 1
+
+
+Enter Product ID: 001
+Enter Product Name: laptop
+Enter Product Price: 70000
+Enter Product Stock: 10
+Product added successfully.
+
+--- Product Management Menu ---
+1. Add Product
+2. Search Product
+3. Get All Products
+4. Update Product
+5. Delete Product
+6. Add to Cart
+7. Exit
+Enter your choice: 1
+
+
+Enter Product ID: 002
+Enter Product Name: mobile
+Enter Product Price: 30000
+Enter Product Stock: 20
+Product added successfully.
+
+--- Product Management Menu ---
+1. Add Product
+2. Search Product
+3. Get All Products
+4. Update Product
+5. Delete Product
+6. Add to Cart
+7. Exit
+Enter your choice: 3
+
+
+Product{ID=1, Name='laptop', Price=70000.0, Stock=10}
+Product{ID=2, Name='mobile', Price=30000.0, Stock=20}
+
+--- Product Management Menu ---
+1. Add Product
+2. Search Product
+3. Get All Products
+4. Update Product
+5. Delete Product
+6. Add to Cart
+7. Exit
+Enter your choice: 2
+
+
+Enter Product ID: 001
+Product{ID=1, Name='laptop', Price=70000.0, Stock=10}
+
+--- Product Management Menu ---
+1. Add Product
+2. Search Product
+3. Get All Products
+4. Update Product
+5. Delete Product
+6. Add to Cart
+7. Exit
+Enter your choice: 4
+
+
+Enter Product ID to update: 002
+Enter New Name: smartphone
+Enter New Price: 35000
+Enter New Stock: 15
+Product updated successfully.
+
+--- Product Management Menu ---
+1. Add Product
+2. Search Product
+3. Get All Products
+4. Update Product
+5. Delete Product
+6. Add to Cart
+7. Exit
+Enter your choice: 5
+
+
+Enter Product ID to delete: 001
+Product deleted successfully.
+
+--- Product Management Menu ---
+1. Add Product
+2. Search Product
+3. Get All Products
+4. Update Product
+5. Delete Product
+6. Add to Cart
+7. Exit
+Enter your choice: 3
+
+
+Product{ID=2, Name='smartphone', Price=35000.0, Stock=15}
+
+--- Product Management Menu ---
+1. Add Product
+2. Search Product
+3. Get All Products
+4. Update Product
+5. Delete Product
+6. Add to Cart
+7. Exit
+Enter your choice: 6
+
+
+Enter Product ID to add to cart: 002
+Enter Quantity: 3
+3 unit(s) of smartphone added to cart.
+
+--- Product Management Menu ---
+1. Add Product
+2. Search Product
+3. Get All Products
+4. Update Product
+5. Delete Product
+6. Add to Cart
+7. Exit
+Enter your choice: 3
+
+
+Product{ID=2, Name='smartphone', Price=35000.0, Stock=12}
+
+--- Product Management Menu ---
+1. Add Product
+2. Search Product
+3. Get All Products
+4. Update Product
+5. Delete Product
+6. Add to Cart
+7. Exit
+Enter your choice: 7
+
+
+Exiting... Thank you!
